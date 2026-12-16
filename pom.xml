@@ -7,12 +7,12 @@
     <parent>
         <groupId>com.storedobject</groupId>
         <artifactId>so-pom21</artifactId>
-        <version>1.1.18</version>
+        <version>2.0.0</version>
         <relativePath/>
     </parent>
 
     <artifactId>so-vaadinpom</artifactId>
-    <version>24.10.7-2</version>
+    <version>24.10.7-3</version>
     <packaging>pom</packaging>
 
     <properties>
@@ -22,9 +22,12 @@
         <jetty-ee10-maven-plugin-version>12.1.14</jetty-ee10-maven-plugin-version>
         <failOnMissingWebXml>false</failOnMissingWebXml>
         <drivers.downloader.phase>pre-integration-test</drivers.downloader.phase>
+        <commons-codec-version>1.23.0</commons-codec-version>
         <commons-lang3-version>3.21.0</commons-lang3-version>
         <commons-text-version>1.15.0</commons-text-version>
         <javassist-version>3.33.0-GA</javassist-version>
+        <asm-version>9.11.1</asm-version>
+        <old-jackson-version>2.23.1</old-jackson-version>
     </properties>
 
     <name>SO Vaadin POM</name>
@@ -123,6 +126,11 @@
 
         <!-- Forcing the latest versions -->
         <dependency>
+            <groupId>commons-codec</groupId>
+            <artifactId>commons-codec</artifactId>
+            <version>${commons-codec-version}</version>
+        </dependency>
+        <dependency>
             <groupId>commons-io</groupId>
             <artifactId>commons-io</artifactId>
             <version>2.22.0</version>
@@ -145,7 +153,7 @@
         <dependency>
             <groupId>org.jsoup</groupId>
             <artifactId>jsoup</artifactId>
-            <version>1.23.2</version>
+            <version>1.24.1</version>
         </dependency>
         <dependency>
             <groupId>org.javassist</groupId>
@@ -155,7 +163,7 @@
         <dependency>
             <groupId>io.netty</groupId>
             <artifactId>netty-all</artifactId>
-            <version>4.2.19.Final</version>
+            <version>4.2.22.Final</version>
             <scope>compile</scope>
         </dependency>
         <dependency>
@@ -179,7 +187,7 @@
         <dependency>
             <groupId>com.fasterxml.jackson.core</groupId>
             <artifactId>jackson-databind</artifactId>
-            <version>2.22.4</version>
+            <version>${old-jackson-version}</version>
             <scope>compile</scope>
         </dependency>
         <dependency>
