@@ -190,6 +190,11 @@
             <groupId>com.vaadin</groupId>
             <artifactId>vaadin-core</artifactId>
             <exclusions>
+                <!-- No spring dependencies -->
+                <exclusion>
+                    <groupId>org.springframework.data</groupId>
+                    <artifactId>spring-data-commons</artifactId>
+                </exclusion>
                 <!-- Disable hilla dev -->
                 <exclusion>
                     <groupId>com.vaadin</groupId>
@@ -199,11 +204,6 @@
                 <exclusion>
                     <groupId>com.vaadin</groupId>
                     <artifactId>flow-react</artifactId>
-                </exclusion>
-                <!-- No spring dependencies -->
-                <exclusion>
-                    <groupId>org.springframework.data</groupId>
-                    <artifactId>spring-data-commons</artifactId>
                 </exclusion>
                 <!-- No vaadin dev, will add optional dependency -->
                 <exclusion>
@@ -304,6 +304,10 @@
                     <groupId>com.vaadin</groupId>
                     <artifactId>vaadin-core</artifactId>
                     <exclusions>
+                        <exclusion>
+                            <groupId>org.springframework.data</groupId>
+                            <artifactId>spring-data-commons</artifactId>
+                        </exclusion>
                         <exclusion>
                             <groupId>com.vaadin</groupId>
                             <artifactId>vaadin-dev</artifactId>
